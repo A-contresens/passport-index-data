@@ -19186,10 +19186,10 @@ LS,IQ,e-visa
 LS,IE,visa required
 LS,IL,eta
 LS,IT,visa required
-LS,JM,visa free
-LS,JP,90
-LS,JO,visa on arrival
-LS,KZ,e-visa
+LS,JM,
+LS,JP,
+LS,JO,
+LS,KZ,
 LS,KE,90
 LS,KI,90
 LS,XK,90

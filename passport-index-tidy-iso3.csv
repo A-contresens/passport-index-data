@@ -19186,10 +19186,10 @@ LSO,IRQ,e-visa
 LSO,IRL,visa required
 LSO,ISR,eta
 LSO,ITA,visa required
-LSO,JAM,visa free
-LSO,JPN,90
-LSO,JOR,visa on arrival
-LSO,KAZ,e-visa
+LSO,JAM,
+LSO,JPN,
+LSO,JOR,
+LSO,KAZ,
 LSO,KEN,90
 LSO,KIR,90
 LSO,XKX,90

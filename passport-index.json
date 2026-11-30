@@ -71812,17 +71812,6 @@
     "IT": {
       "status": "visa required"
     },
-    "JM": {
-      "status": "visa free"
-    },
-    "JO": {
-      "status": "visa on arrival",
-      "days": 30
-    },
-    "JP": {
-      "status": "visa free",
-      "days": 90
-    },
     "KE": {
       "status": "visa free",
       "days": 90
@@ -71855,9 +71844,6 @@
     },
     "KW": {
       "status": "visa required"
-    },
-    "KZ": {
-      "status": "e-visa"
     },
     "LA": {
       "status": "visa required"
